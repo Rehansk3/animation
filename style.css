@@ -1,0 +1,40 @@
+body, html {
+  height: 100%;
+  margin: 0;
+  background: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  flex-direction: column;
+  color: whitesmoke;
+}
+
+.spinner {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  animation: spin 1.5s linear infinite;
+  box-shadow:
+    30px 0 0 red,
+    21px 21px 0 yellowgreen,
+    0 30px 0 grey,
+    -21px 21px 0 black,
+    -30px 0 0 purple,
+    -21px -21px 0 orange,
+    0 -30px 0 seagreen,
+    21px -21px 0 pink;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+p {
+  margin-top: 35px;
+  font-size: 18px;
+  letter-spacing: 5px;
+}
